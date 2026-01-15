@@ -1,0 +1,170 @@
+/* google font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;800&family=VT323&display=swap');
+
+/* layout */
+:root {
+  --primary: #1aac83;
+  --error: #e7195a;
+}
+body {
+  background: #D2B48C;
+  margin: 0;
+  font-family: "Poppins";
+}
+header {
+  background-image: url('../public/images/NavbarImage.jpg'); /* Set the background image */
+  background-size: cover; /* Cover the entire header */
+  background-position: center; /* Center the image */
+  background-repeat: no-repeat; /* Prevent tiling */
+  width: 100%; /* Full width */
+  height: 60vh; /* Adjust height as needed */
+  display: flex; /* Optional: Use flex for centering content */
+  align-items: center; /* Align content vertically */
+  justify-content: center; /* Align content horizontally */
+}
+
+header .container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 5px 10px;
+  display: flex;
+  /* align-items: center; */
+  justify-content: space-between;
+}
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&display=swap');
+
+header a {
+    color: #2E6957; /* Deep green to match the leaves */
+    background: linear-gradient(45deg, #F4E1C6, #D2B48C); /* Warm beige & tan gradient */
+    padding: 5px 12px; /* Balanced spacing */
+    border-radius: 12px; /* Softer rounded edges */
+    font-weight: bold;
+    font-size: 16px;
+    font-family: 'Dancing Script', cursive; /* Elegant cursive font */
+    text-transform: capitalize; /* Softer than uppercase */
+    letter-spacing: 1px;
+    box-shadow: 0 4px 6px rgba(114, 85, 61, 0.4); /* Warm shadow */
+    transition: all 0.3s ease-in-out;
+    text-decoration: none;
+    text-align: center;
+}
+
+header a:hover {
+    transform: scale(1.1);
+    background: linear-gradient(45deg, #D2B48C, #A67B5B); /* Warmer earthy tones */
+    box-shadow: 0 6px 15px rgba(114, 85, 61, 0.6);
+}
+
+
+
+.pages{
+  max-width: 1400px;
+  padding: 20px;
+  margin: 0 auto;
+}
+
+/* homepage */
+:root {
+  --primary: #2E6957; /* Deep green inspired by the leaves */
+  --background-light: #F8F6F2; /* Soft off-white for a clean look */
+  --accent-warm: #D2B48C; /* Warm tan for subtle highlights */
+  --text-dark: #5B4636; /* Earthy brown for contrast */
+  --shadow-light: rgba(114, 85, 61, 0.15); /* Soft brown shadow */
+}
+
+.home {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 80px; /* Slightly reduced gap for balance */
+}
+
+.workout-details {
+  background: var(--background-light); /* Soft warm white */
+  border-radius: 12px; /* Softer rounded edges */
+  margin: 20px auto;
+  padding: 24px;
+  position: relative;
+  box-shadow: 4px 4px 10px var(--shadow-light); /* Warm, soft shadow */
+  border-left: 6px solid var(--primary); /* Elegant left border for emphasis */
+}
+
+.workout-details h4 {
+  margin: 0 0 12px 0;
+  font-size: 1.3em;
+  color: var(--primary);
+  font-family: 'Dancing Script', cursive; /* Stylish cursive */
+}
+
+.workout-details p {
+  margin: 0;
+  font-size: 1em;
+  color: var(--text-dark); /* Softer, earthy text color */
+  line-height: 1.5;
+}
+
+.workout-details span {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  cursor: pointer;
+  background: var(--accent-warm); /* Warm tan */
+  padding: 8px;
+  border-radius: 50%;
+  color: var(--text-dark);
+  transition: background 0.3s ease-in-out;
+}
+
+.workout-details span:hover {
+  background: var(--primary); /* Turns deep green on hover */
+  color: #fff;
+}
+
+
+/*new workout form*/
+label,input{
+  display: block;
+  
+}
+.text{
+  color: var(--primary);
+  font-family: 'Dancing Script', cursive;
+  text-shadow: 2px 2px 5px rgba(100, 100, 99, 0.5); /* Soft glowing effect */
+}
+label{
+  color:#131212;
+  font-family: 'Dancing Script', cursive;
+}
+
+input{
+  padding: 10px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+form button{
+  background: var(--primary);
+  border: 0;
+  color: #fff;
+  padding: 10px;
+  font-family: "Poppins";
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+
+
+div.error{
+  padding: 10px;
+  background: #ffefef;
+  border: 1px solid var(--error);
+  color: var(--error);
+  border-radius: 4px;
+  margin: 20px 0;
+}
+input.error{
+  border: 1px solid var(--error);
+}
